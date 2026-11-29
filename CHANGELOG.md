@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.6](https://github.com/teandresmith/sqlgen/compare/v0.1.5...v0.1.6) (2026-11-29)
+
+
+### Bug Fixes
+
+* **gen:** guard the upsert conflict branch to the resolved tenant (FIX-406) ([#16](https://github.com/teandresmith/sqlgen/issues/16)) ([2d7f9fd](https://github.com/teandresmith/sqlgen/commit/2d7f9fde2894476df4f6b3c6328ccff8b0674f92))
+
 ## [0.1.5](https://github.com/teandresmith/sqlgen/compare/v0.1.4...v0.1.5) (2026-11-25)
 
 
